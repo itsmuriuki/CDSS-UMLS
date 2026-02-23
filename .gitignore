@@ -84,4 +84,4 @@ experiments/*/results/
 *.bak
 *.swp
 *.md
-
+!README.md
